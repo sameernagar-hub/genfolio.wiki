@@ -1,5 +1,3 @@
-# Build your own Genfolio
-
 Genfolio is MIT-licensed. The pattern matters more than my content, so here's how to make one.
 
 ## Steps

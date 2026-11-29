@@ -1,5 +1,3 @@
-# The idea
-
 ## The one rule
 
 I build AI that shows its receipts. Agents that can't lie about their work. A model that cites evidence or says it doesn't know.

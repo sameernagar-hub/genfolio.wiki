@@ -1,5 +1,3 @@
-# Keeping it true
-
 A portfolio built on receipts has one way to fail: the receipts go stale. This is how I keep them current.
 
 ## Adding a fact

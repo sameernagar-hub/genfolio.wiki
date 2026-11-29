@@ -1,5 +1,3 @@
-# The AI
-
 ## Grounded, not fine-tuned
 
 I didn't fine-tune a model on my career. A fine-tuned model blends facts into its weights, and then nobody can tell where an answer came from, or fix one fact without retraining.

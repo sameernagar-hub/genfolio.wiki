@@ -1,5 +1,3 @@
-# Design and experience
-
 The design brief was one sentence: **a reader should get the point in ten seconds and find proof in one click.**
 
 ## Layout

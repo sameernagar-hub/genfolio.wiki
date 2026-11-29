@@ -1,5 +1,3 @@
-# FAQ
-
 **What is a Genfolio?**
 A portfolio rebuilt as structured evidence, with an AI that can only say what the evidence supports. The term is mine; see [The idea](The-Idea).
 

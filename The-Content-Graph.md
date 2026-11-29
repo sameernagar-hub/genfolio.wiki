@@ -1,5 +1,3 @@
-# The content graph
-
 There's no CMS and no database. Everything the page shows and the AI knows lives in typed TypeScript files under `src/content/`.
 
 ## The files

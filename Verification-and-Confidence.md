@@ -1,5 +1,3 @@
-# Verification and confidence
-
 The feature that makes a Genfolio a Genfolio: **ask it to check a claim, and it shows you the proof.**
 
 ## How to trigger it

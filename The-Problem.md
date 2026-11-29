@@ -1,5 +1,3 @@
-# The problem
-
 ## Real work that's hard to see
 
 Genfolio isn't for everyone who needs a website. It solves one specific problem: **an engineer whose best work is real, but sits where readers don't look, and can't be checked in the minute they spend on it.**

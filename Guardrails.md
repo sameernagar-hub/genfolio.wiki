@@ -1,5 +1,3 @@
-# Guardrails
-
 An AI that talks about a real person has to meet a higher bar than one that writes poems. Six layers, from cheapest to last resort.
 
 ## 1. Pre-model filter

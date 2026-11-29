@@ -1,17 +1,13 @@
-# How it works
-
 ## The flow
 
 ```mermaid
 flowchart LR
-  subgraph content["src/content"]
-    person & roles & projects & saayam & skills & principles & research & achievements & orgs
-  end
-  content --> graph["graph.ts<br/>validate ids · backlinks · AI profile"]
-  graph --> page["page.tsx<br/>server-rendered, refreshed hourly"]
-  graph --> assistant["assistant.ts<br/>rules · guardrails · offline answers"]
-  assistant --> chat["/api/chat<br/>Gemini → Groq → offline<br/>streamed, rate-limited, leak-guarded"]
-  github["GitHub API"] --> page
+  content["src/content<br/>person · roles · projects · saayam<br/>skills · principles · research"]
+  content --> joiner["graph.ts<br/>validate ids · backlinks · AI profile"]
+  joiner --> pg["page.tsx<br/>server-rendered, refreshed hourly"]
+  joiner --> rules["assistant.ts<br/>rules · guardrails · offline answers"]
+  rules --> api["/api/chat<br/>Gemini → Groq → offline<br/>streamed · rate-limited · leak-guarded"]
+  gh["GitHub API"] --> pg
 ```
 
 ## The stack
